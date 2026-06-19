@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Random Password Generator
 
-## Getting Started
+A simple and responsive password generator built with Next.js, React, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+Generate strong and customizable passwords by selecting different character types and password length.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+# Features
+ * Include Capital Letters
+* Include Small Letters
+* Include Numbers
+* Include Symbols
+* Custom Password Length (4 - 32)
+* One-click Copy to Clipboard
+* Instant Password Generation
+* Responsive Design
+# Screenshot
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+![password-generator-app](./public/image.png)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+# How to Use
+1.Choose the password length.
+2.Select one or more character options:
+* Capital Letters
+* Small Letters
+* Numbers
+* Symbols
+3.Click Generate Password.
+4.Click Copy to copy the generated password to your clipboard.
+# Password Options
+Option	Description
+Capital Letters	A-Z
+Small Letters	a-z
+Numbers	0-9
+Symbols	Special characters
+# Tech Stack
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
 
-To learn more about Next.js, take a look at the following resources:
+# Author
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Created by Sana Chishtti
