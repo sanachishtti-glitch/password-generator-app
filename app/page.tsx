@@ -74,7 +74,7 @@ console.log({capital,small,number,symbol,password})
             max={32}
             value={length}
             onChange={(e) => setLength(Number(e.target.value))}
-            // className=" rounded "
+          
           />
         </div>
 
